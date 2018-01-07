@@ -2,9 +2,9 @@
 
 ## Wazimap
 
-[Wazimap] (https://wazimap.co.za/) is a fork of [CensusReporter] (https://censusreporter.org) project which was funded by a Knight News Challenge grant. CensusReporter project makes it easier for journalists to write stories using Census data. Wazimap is built and maintained by [Code for South Africa] (http://code4sa.org/). Other implementations include [Wazimap Kenya] (https://kenya.wazimap.org/) and [Wazimap South Africa] (https://wazimap.co.za), the first Wazimap implementation. All of these tools are completely open source.
+[Wazimap](https://wazimap.co.za/) is a fork of [CensusReporter](https://censusreporter.org) project which was funded by a Knight News Challenge grant. CensusReporter project makes it easier for journalists to write stories using Census data. Wazimap is built and maintained by [Code for South Africa](http://code4sa.org/). Other implementations include [Wazimap Kenya](https://kenya.wazimap.org/) and [Wazimap South Africa](https://wazimap.co.za), the first Wazimap implementation. All of these tools are completely open source.
 
-[NepalMap] (http://nepalmap.org) is a project of Code for Nepal, which is based on Wazimap, to make data more accessible and understandable to the general public. NepalMap uses data from [Central Bureau of Statistics] (http://www.cbs.gov.np/), and other official sources, to create user-friendly data visualizations on key demographic issues.
+[NepalMap](http://nepalmap.org) is a project of Code for Nepal, which is based on Wazimap, to make data more accessible and understandable to the general public. NepalMap uses data from [Central Bureau of Statistics](http://www.cbs.gov.np/), and other official sources, to create user-friendly data visualizations on key demographic issues.
 
 
 ### Project 1: Localization (l10n)/Internationalization(i18n) for CensusReporter Data:
@@ -92,7 +92,7 @@ Aish Raj Dahal (@aishraj on IRC, #codefornepal on #freenode)
 ### Project 1: Support for Other Nepali Languages
 
 #### Brief explanation
-Lekhanee Android is a soft keyboard for Nepali languages for Android. This project is based on indic-keyboard which in turn is based on AOSP's LatinIME package. The keyboard currently supports [Devanagari] (https://en.wikipedia.org/wiki/Devanagari) script. This project is about adding extending keyboard support for other scripts like [Ranjana] (https://en.wikipedia.org/wiki/Ranjana_alphabet) and [Tirhuta] (https://en.wikipedia.org/wiki/Tirhuta). 
+Lekhanee Android is a soft keyboard for Nepali languages for Android. This project is based on indic-keyboard which in turn is based on AOSP's LatinIME package. The keyboard currently supports [Devanagari](https://en.wikipedia.org/wiki/Devanagari) script. This project is about adding extending keyboard support for other scripts like [Ranjana](https://en.wikipedia.org/wiki/Ranjana_alphabet) and [Tirhuta](https://en.wikipedia.org/wiki/Tirhuta). 
 
 #### Expected results
 Keyboard with support for Ranjana and Tirhuta scripts.
@@ -103,7 +103,7 @@ Java, Python, Android development
 #### Mentor
 Prasanna Suman
 
-## [Quillpad] (http://www.quillpad.in/index.html#.Wjb6SzeIZXI)
+## [Quillpad](http://www.quillpad.in/index.html#.Wjb6SzeIZXI)
 ### Project 1: Build an API to interface with Quillpad
 #### Brief explanation
 Quillpad is a predictive transliteration tool for Indic languages. It currently supports Hindi, Nepali, Bengali, Marathi, Tamil, Telugu, Malyalam, Kannada, Punjabi, Bengali, and Gujrati. We aim to build an API interface for Quillpad to integrate with android platform.
@@ -130,7 +130,7 @@ Students should know basic Nepali language grammar and phonetics. Students will 
 #### Mentor
 Shreyasha Paudel
 
-## [Tesseract] (https://github.com/tesseract-ocr/tesseract/wiki/TrainingTesseract-4.00)
+## [Tesseract](https://github.com/tesseract-ocr/tesseract/wiki/TrainingTesseract-4.00)
 
 ### Project 1: Create Tesseract 4.00 OCR models for non-mainstream Nepalese scripts
 #### Brief explanation
